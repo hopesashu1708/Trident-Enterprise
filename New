@@ -1,0 +1,14 @@
+TRIDENT-ENTERPRISE/
+│── index.html
+│── about.html
+│── services.html
+│── products.html
+│── amc.html
+│── projects.html
+│── contact.html
+│── css/
+│    └── style.css
+│── js/
+│    └── script.js
+│── images/
+│── assets/
